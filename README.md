@@ -2,10 +2,10 @@
 
 Welcome to my GitHub! I’m a full stack developer who builds web apps for court booking, tournaments, point-of-sale, and school content management.
 
-## About Me
+## 🚀 About Me
 
-- I build responsive interfaces with React, Vue.js, and Tailwind CSS, and write backend APIs with FastAPI and Laravel.
-- I’ve led live client walkthroughs to show staff how to use new features in their day-to-day work.
+- 💻 I build responsive interfaces with React, Vue.js, and Tailwind CSS, and write backend APIs with FastAPI and Laravel.
+- 🎓 I’ve led live client walkthroughs to show staff how to use new features in their day-to-day work.
 
 If you’re new here, [take a look at my projects](#projects). CamSur Pickleball is a good place to start if you’d like to see how I bring live updates, scheduling, and booking together.
 
@@ -39,7 +39,7 @@ Built event pages and reusable FAQs supporting six locales. Added page metadata 
 
 ## 🌱 Currently Exploring
 
-- **Mobile app development** — Learning Dart and exploring how Flutter uses it to build mobile interfaces.
+- 📱 **Mobile app development** — Learning Dart and exploring how Flutter uses it to build mobile interfaces.
 
 ## Frontend and UI/UX highlights
 
