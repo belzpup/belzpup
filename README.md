@@ -22,10 +22,18 @@ Built event pages and reusable FAQs supporting six locales. Added page metadata 
 
 ## Technical skills
 
-- **Frontend** — JavaScript, TypeScript, React, Vue.js, Inertia.js, Tailwind CSS
+- **Frontend** — JavaScript, TypeScript, React, Vue.js, Inertia.js, HTML, CSS, Tailwind CSS
+- **CSS and layout** — Responsive breakpoints, CSS Grid, Flexbox, transitions, animations, and print styles
 - **Backend and APIs** — Python, FastAPI, PHP, Laravel, REST APIs, WebSockets
 - **Databases** — MongoDB, MySQL, MariaDB
 - **Development tools** — Git, Docker, GitHub Copilot, Cursor
+
+## Frontend and UI/UX highlights
+
+- **CamSur Pickleball** — Adapted the navigation and landing page for phones and desktops using Tailwind breakpoints and Flexbox. Built an animated tournament carousel and added field focus and validation to the registration wizard.
+- **Pili Grove POS** — Styled a printable receipt with custom typography, aligned transaction details, and CSS rules that limit printing to the receipt.
+- **GMVCC School CMS** — Built a responsive CSS Grid layout for featured news and a campus gallery with slide transitions and screen-reader labels for navigation controls.
+- **VisitCamSur Booking** — Styled checkout buttons for mobile and desktop, showed localized guidance when a payment method was missing, and disabled submission until one was selected.
 
 ## How I work
 
