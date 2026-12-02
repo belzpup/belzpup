@@ -1,4 +1,4 @@
-# John Ignacious G. Albaño
+# John Ignacious G. Albaño (Jigs)
 
 Full Stack Developer based in Camarines Sur, Philippines. I build web applications for court booking, tournament management, point-of-sale, and school content management.
 
