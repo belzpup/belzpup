@@ -27,13 +27,19 @@ Implemented campus-based admin permissions and media uploads. Added paginated ne
 
 Built event pages and reusable FAQs supporting six locales. Added page metadata and XML sitemap coverage for Camarines Sur tourism content, and improved payment-method selection at checkout.
 
-## Technical skills
+## Tech Stack
+
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,react,vue,tailwind,py,fastapi,php,laravel,mongodb&amp;perline=7" width="300" alt="JavaScript, TypeScript, HTML, CSS, React, Vue.js, Tailwind CSS, Python, FastAPI, PHP, Laravel, and MongoDB" />
 
 - **Frontend** — JavaScript, TypeScript, React, Vue.js, Inertia.js, HTML, CSS, Tailwind CSS
 - **CSS and layout** — Responsive breakpoints, CSS Grid, Flexbox, transitions, animations, and print styles
 - **Backend and APIs** — Python, FastAPI, PHP, Laravel, REST APIs, WebSockets
 - **Databases** — MongoDB, MySQL, MariaDB
 - **Development tools** — Git, Docker, GitHub Copilot, Cursor
+
+## 🌱 Currently Exploring
+
+- **Mobile app development** — Learning Dart and exploring how Flutter uses it to build mobile interfaces.
 
 ## Frontend and UI/UX highlights
 
