@@ -35,6 +35,13 @@ Built event pages and reusable FAQs supporting six locales. Added page metadata 
 - **GMVCC School CMS** — Built a responsive CSS Grid layout for featured news and a campus gallery with slide transitions and screen-reader labels for navigation controls.
 - **VisitCamSur Booking** — Styled checkout buttons for mobile and desktop, showed localized guidance when a payment method was missing, and disabled submission until one was selected.
 
+## Backend and server highlights
+
+- **CamSur Pickleball** — Built Python and FastAPI endpoints backed by MongoDB for tournament registration, payment proofs, and court reservation conflict checks. Used WebSockets to publish live updates. The Docker Compose setup runs the API with Uvicorn.
+- **Pili Grove POS** — Built FastAPI and MongoDB workflows for cashier transactions, receipt validation, and reporting. Used openpyxl for Excel exports and WebSockets for live activity updates. The deployment configuration uses Uvicorn and includes an Nginx reverse proxy for API and WebSocket traffic.
+- **GMVCC School CMS** — Used Python, FastAPI, and MongoDB for campus-scoped admin permissions, media uploads, and paginated CMS news. The backend runs with Uvicorn.
+- **VisitCamSur Booking** — Built PHP and Laravel backend features for event data fetching and caching, localized content, and XML sitemap generation. Used Laravel Sail with Docker Compose and MySQL for local development.
+
 ## How I work
 
 I use GitHub Copilot and Cursor to assist implementation. My release workflow has included testing changes on staging, incorporating feedback, deploying after client approval, and leading live training for clients.
