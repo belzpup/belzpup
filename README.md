@@ -2,6 +2,8 @@
 
 Welcome to my GitHub! I’m a full stack developer who builds web apps for court booking, tournaments, point-of-sale, and school content management.
 
+[View my portfolio](https://jigs-portfolio.vercel.app/) to try interactive demos of my AI-assisted development work, including court booking, POS receipts, campus news layouts, and checkout.
+
 ## 🚀 About Me
 
 - 💻 I build responsive interfaces with React, Vue.js, and Tailwind CSS, and write backend APIs with FastAPI and Laravel.
