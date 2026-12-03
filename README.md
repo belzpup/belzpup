@@ -38,10 +38,15 @@ Built event pages and reusable FAQs supporting six locales. Added page metadata 
 - **Backend and APIs** — Python, FastAPI, PHP, Laravel, REST APIs, WebSockets
 - **Databases** — MongoDB, MySQL, MariaDB
 - **Development tools** — Git, Docker, GitHub Copilot, Cursor
+- **Cloud storage** — AWS (Amazon S3)
 
 ## 🌱 Currently Exploring
 
 - 📱 **Mobile app development** — Learning Dart and exploring how Flutter uses it to build mobile interfaces.
+
+## 🎮 Just for fun
+
+I’m making a small Roblox game with a friend. I build character movement and combat animation prototypes in Blender and use Luau to preview them in Roblox Studio.
 
 ## Frontend and UI/UX highlights
 
@@ -52,7 +57,7 @@ Built event pages and reusable FAQs supporting six locales. Added page metadata 
 
 ## Backend and server highlights
 
-- **CamSur Pickleball** — Built Python and FastAPI endpoints backed by MongoDB for tournament registration, payment proofs, and court reservation conflict checks. Used WebSockets to publish live updates. The Docker Compose setup runs the API with Uvicorn.
+- **CamSur Pickleball** — Built FastAPI endpoints backed by MongoDB for tournament registration, payment proofs, and court reservation conflict checks. Used WebSockets for live updates and integrated Amazon S3 for gallery, shop, and tournament images. The API returns cacheable S3 or CDN URLs so browsers can load images directly. The Docker Compose setup runs the API with Uvicorn.
 - **Pili Grove POS** — Built FastAPI and MongoDB workflows for cashier transactions, receipt validation, and reporting. Used openpyxl for Excel exports and WebSockets for live activity updates. The deployment configuration uses Uvicorn and includes an Nginx reverse proxy for API and WebSocket traffic.
 - **GMVCC School CMS** — Used Python, FastAPI, and MongoDB for campus-scoped admin permissions, media uploads, and paginated CMS news. The backend runs with Uvicorn.
 - **VisitCamSur Booking** — Built PHP and Laravel backend features for event data fetching and caching, localized content, and XML sitemap generation. Used Laravel Sail with Docker Compose and MySQL for local development.
