@@ -35,9 +35,9 @@ Built event pages and reusable FAQs supporting six locales. Added page metadata 
 
 - **Frontend** — JavaScript, TypeScript, React, Vue.js, Inertia.js, HTML, CSS, Tailwind CSS
 - **CSS and layout** — Responsive breakpoints, CSS Grid, Flexbox, transitions, animations, and print styles
-- **Backend and APIs** — Python, FastAPI, PHP, Laravel, REST APIs, WebSockets
+- **Backend and APIs** — Python, FastAPI, PHP, Laravel, REST APIs, WebSockets, Postman
 - **Databases** — MongoDB, MySQL, MariaDB
-- **Development tools** — Git, Docker, GitHub Copilot, Cursor
+- **Development tools** — Git, GitHub Desktop, Docker, GitHub Copilot, Cursor
 - **Cloud storage** — AWS (Amazon S3)
 
 ## 🌱 Currently Exploring
@@ -61,5 +61,7 @@ Built event pages and reusable FAQs supporting six locales. Added page metadata 
 ## How I work
 
 I use Figma mockups and user stories to clarify what clients need, then track the work in ClickUp during Agile sprints. I use GitHub Copilot and Cursor to assist development, test changes on staging, and deploy after client approval.
+
+I use Postman to reproduce REST API errors and verify status codes and response data before wiring endpoints into the frontend. I use GitHub Desktop for day-to-day Git branch and commit work.
 
 In live client training, I use mockups and realistic scenarios to demonstrate workflows, answer questions, and clear up confusing steps. I bring recurring questions and feedback into sprint retrospectives so the team can identify what to improve next.
