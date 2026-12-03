@@ -64,4 +64,6 @@ I’m making a small Roblox game with a friend. I build character movement and c
 
 ## How I work
 
-I use GitHub Copilot and Cursor to assist implementation. My release workflow has included testing changes on staging, incorporating feedback, deploying after client approval, and leading live training for clients.
+I use Figma mockups and user stories to clarify what clients need, then track the work in ClickUp during Agile sprints. I use GitHub Copilot and Cursor to assist development, test changes on staging, and deploy after client approval.
+
+In live client training, I use mockups and realistic scenarios to demonstrate workflows, answer questions, and clear up confusing steps. I bring recurring questions and feedback into sprint retrospectives so the team can identify what to improve next.
