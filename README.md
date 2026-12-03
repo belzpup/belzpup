@@ -44,10 +44,6 @@ Built event pages and reusable FAQs supporting six locales. Added page metadata 
 
 - 📱 **Mobile app development** — Learning Dart and exploring how Flutter uses it to build mobile interfaces.
 
-## 🎮 Just for fun
-
-I’m making a small Roblox game with a friend. I build character movement and combat animation prototypes in Blender and use Luau to preview them in Roblox Studio.
-
 ## Frontend and UI/UX highlights
 
 - **CamSur Pickleball** — Adapted the navigation and landing page for phones and desktops using Tailwind breakpoints and Flexbox. Built an animated tournament carousel and added field focus and validation to the registration wizard.
